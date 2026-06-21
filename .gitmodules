@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/brahmmareddy-123/smart_job_portal_backend
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/brahmmareddy-123/smart_job_portal_frontend
